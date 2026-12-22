@@ -16,6 +16,13 @@ export function Home() {
           <p>{post.dek}</p>
         </li>
       ))}
+      <li className="post-list-item">
+        <span className="post-date">Project</span>
+        <h2>
+          <a href="https://teghsingh123.github.io/nba-trade-gm/">NBA Trade GM</a>
+        </h2>
+        <p>Pick a team, build a trade, and see if the other team's AI GM takes the deal.</p>
+      </li>
     </ul>
   );
 }
